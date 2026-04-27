@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Location pin body — shifted right/down to center, scaled ~75% -->
+    <path
+        android:fillColor="#8B0033"
+        android:pathData="M36,78 C25,66 17,56 17,44 A19,19,0,0,1,55,44 C55,56 47,66 36,78Z" />
+
+    <!-- White circle cutout inside pin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,33 A10,10,0,1,0,36.01,33Z" />
+
+    <!-- Road body -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#8B0033"
+        android:strokeWidth="13"
+        android:strokeLineCap="round"
+        android:pathData="M52,84 C52,68 62,58 71,45 C76,38 79,31 81,24" />
+
+    <!-- Road left edge -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#6B0026"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M46,83 C46,67 56,57 65,44 C70,37 73,30 75,23" />
+
+    <!-- Road right edge -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#6B0026"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M58,83 C58,67 68,57 77,44 C82,37 85,30 87,23" />
+
+    <!-- Road center dashes -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M54,77 C54,73 55,70 57,66" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M60,61 C61,57 63,54 65,51" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M68,46 C70,42 72,39 73,36" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M76,31 C77,28 78,26 79,23" />
+
+</vector>

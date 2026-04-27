@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#FFFFFF" rx="90"/>
+
+  <!-- Location pin -->
+  <path fill="#8B0033"
+    d="M175,372 C118,308 76,262 76,204 A99,99 0 1 1 274,204 C274,262 232,308 175,372 Z"/>
+
+  <!-- White ring inside pin -->
+  <circle cx="175" cy="197" r="48" fill="#FFFFFF"/>
+  <circle cx="175" cy="197" r="28" fill="#8B0033"/>
+
+  <!-- Road — filled shape approximating a curved band -->
+  <path fill="#8B0033"
+    d="M238,430
+       C232,396 248,364 268,332
+       C288,300 312,272 326,238
+       C334,218 338,196 340,174
+       L372,182
+       C370,208 364,232 355,254
+       C340,292 315,322 294,356
+       C272,392 258,422 266,458
+       Z"/>
+
+  <!-- White center dashes on road -->
+  <line x1="258" y1="410" x2="268" y2="382" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="284" y1="354" x2="296" y2="326" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="314" y1="300" x2="328" y2="272" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="344" y1="248" x2="356" y2="220" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+</svg>
